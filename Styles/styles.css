@@ -1083,6 +1083,19 @@ footer hr,
   filter: drop-shadow(0 0 12px rgba(250, 92, 92, 0.55));
 }
 
+.footer-itch-embed {
+  max-width: 552px;
+  margin: 0 auto 2rem;
+}
+
+.footer-itch-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 552px;
+  margin: 0 auto;
+  border: 0;
+}
+
 .footer-logo {
   font-family: var(--f-head);
   font-size: 1.4rem;
