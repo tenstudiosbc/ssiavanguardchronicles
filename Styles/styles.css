@@ -1915,3 +1915,9 @@ body::after {
   color: var(--accent);
 }
 .news-share-button { appearance: none; }
+
+
+/* itch.io devlogs share the native SSIAVC dispatch card design */
+.news-article--itch { scroll-margin-top: 92px; }
+.news-article--itch .news-article-meta { line-height: 1.6; }
+.news-article--itch .news-article-actions { display:flex; flex-wrap:wrap; gap:.65rem; margin-top:1rem; }

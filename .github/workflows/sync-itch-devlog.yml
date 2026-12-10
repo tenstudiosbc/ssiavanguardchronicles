@@ -1,0 +1,29 @@
+name: Sync itch.io Devlog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-devlog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+      - name: Fetch itch.io RSS and update local cache
+        run: python3 Scripts/fetch-itch-devlog.py
+      - name: Commit cache when changed
+        run: |
+          if ! git diff --quiet -- News/devlog.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add News/devlog.json
+            git commit -m "chore: sync itch.io devlog feed"
+            git push
+          else
+            echo "Devlog cache is already up to date."
+          fi

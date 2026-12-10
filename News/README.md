@@ -47,3 +47,10 @@ Use HTML fragments, not a full page with `<html>`, `<head>`, and `<body>`. The l
 ## Permalinks and sharing
 
 Each article should have a unique `id` and matching `data-news-slug`, for example `news-lan-multiplayer-112`. The homepage loader adds an **Open update** link and a **Share** button to each article. The permalink uses the homepage URL plus that article's hash, so opening it loads the news list and jumps to the selected update. Share uses the device share sheet when available, otherwise it copies the link or offers a copy prompt.
+
+
+## itch.io Devlog RSS integration
+
+The public itch.io devlog RSS is cached into `News/devlog.json` by `Scripts/fetch-itch-devlog.py`. The GitHub Actions workflow `.github/workflows/sync-itch-devlog.yml` runs every six hours and can also be started manually. The homepage reads the JSON cache and renders entries as native `.news-article` cards; it does not embed itch.io HTML or depend on browser-side RSS/CORS access.
+
+After pushing the repository, enable GitHub Actions and run **Sync itch.io Devlog** once manually. The scheduled workflow will keep the cache refreshed. If the feed cannot be reached, previously cached JSON remains in place because the sync script only writes after a successful RSS parse.
