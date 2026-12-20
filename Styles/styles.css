@@ -2163,12 +2163,7 @@ body { min-width: 320px; overflow-x: clip; }
   line-height: 1.6;
 }
 @media (max-width: 900px) {
-  .legal-toc {
-    position: static;
-    max-height: none;
-    overflow: visible;
-  }
-    .footer-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.footer-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-directory-column:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
@@ -2184,14 +2179,7 @@ body { min-width: 320px; overflow-x: clip; }
    Navigation remains semantic links for accessibility, but is rendered
    as tactile button controls rather than plain underlined text.
 */
-.legal-toc nav {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: .5rem;
-}
-.legal-toc a,
-.footer-directory .footer-nav a,
-.footer-page-directory-list a {
+
   display: inline-flex;
   align-items: center;
   justify-content: flex-start;
@@ -2530,7 +2518,7 @@ section {
        .tb-team-display, .tb-team-strength) {
   border-radius: var(--radius-md);
 }
-:where(.brief-card, .spec-box, .notice-panel, .legal-content) {
+:where(.brief-card, .spec-box, .notice-panel) {
   padding: clamp(1rem, 2.5vw, 2rem);
 }
 
@@ -2652,7 +2640,7 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
 /* Small phones */
 @media (max-width: 560px) {
   :root { --content-gutter: .75rem; --section-space: 2.5rem; }
-  .section-title, .header-title, .legal-hero h1 {
+
     font-size: clamp(1.65rem, 8vw, 2.35rem);
   }
   .hero-ctas { width: 100%; }
