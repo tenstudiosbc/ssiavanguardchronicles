@@ -2696,8 +2696,7 @@ button, a, input, select, textarea { touch-action: manipulation; }
   max-width: var(--content-max);
   min-width: 0;
 }
-:where(.section-header, .header-content, .contact-layout, .contact-form-grid,
-       .tb-main-grid, .tb-topbar, .worldmap-shell, .map-toolbar) > * {
+:where(.section-header, .header-content, .contact-layout, .contact-form-grid, .worldmap-shell, .map-toolbar) > * {
   min-width: 0;
 }
 :where(p, li, td, th, a, button, label, h1, h2, h3, h4) {
@@ -2723,8 +2722,7 @@ section {
 
 /* Shared card and content surfaces */
 :where(.brief-card, .spec-box, .banner-card, .news-article,
-       .notice-panel, .character-card, .tb-left-panel, .tb-right-panel,
-       .tb-team-display, .tb-team-strength, .map-panel, .contact-form-panel,
+       .notice-panel, .character-card, .map-panel, .contact-form-panel,
        .contact-side-card, .legal-content, .legal-toc) {
   min-width: 0;
   overflow-wrap: anywhere;
@@ -2767,23 +2765,14 @@ section {
 :where(.search-wrap input, .tb-search input) { width: 100%; min-width: 0; }
 
 /* Team Builder: preserve a useful two-panel workspace until tablet width. */
-.tb-main-grid {
-  display: grid;
-  grid-template-columns: minmax(260px, .85fr) minmax(0, 1.5fr);
-  gap: clamp(.8rem, 2vw, 1.25rem);
-}
-.tb-left-panel, .tb-right-panel { min-width: 0; }
-.tb-team-slots {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 1fr));
-  gap: .7rem;
-}
+
+
+
 .tb-counter-table, .privacy-table {
   width: 100%;
   border-collapse: collapse;
 }
 .tb-counter-info, .privacy-table-wrap { max-width: 100%; overflow-x: auto; }
-.tb-counter-table { min-width: 480px; }
 
 /* World map: allow the map viewport to shrink without stretching its image. */
 .worldmap-shell, .worldmap-viewport, .worldmap-stage {
@@ -2796,7 +2785,7 @@ section {
 .map-control { min-height: var(--control-height); }
 
 /* Tables, code and long technical content should scroll inside their panels. */
-:where(.privacy-table-wrap, .tb-counter-info, pre, .table-responsive) {
+:where(.privacy-table-wrap, pre, .table-responsive) {
   max-width: 100%;
   overflow-x: auto;
   overscroll-behavior-x: contain;
@@ -2814,7 +2803,7 @@ pre, code { overflow-wrap: anywhere; }
 :where(button, .btn-primary, .btn-ghost, .tb-btn, .btn-char-action) {
   min-height: 42px;
 }
-:where(.hero-ctas, .char-actions, .news-article-actions, .tb-controls-left) {
+:where(.hero-ctas, .char-actions, .news-article-actions) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2839,8 +2828,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
 /* Tablet */
 @media (max-width: 900px) {
   :root { --content-gutter: 1.15rem; }
-  .tb-main-grid { grid-template-columns: minmax(0, 1fr); }
-  .tb-left-panel { max-height: none; }
   .legal-layout { grid-template-columns: minmax(0, 1fr); }
   .legal-toc { position: static; max-height: none; }
   .footer-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -2879,8 +2866,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
     flex-wrap: wrap;
   }
   .section-line { min-width: 0; }
-  .tb-topbar { flex-wrap: wrap; }
-  .tb-team-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .worldmap-viewport { max-height: 72svh; }
   .legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-directory { grid-template-columns: minmax(0, 1fr); }
@@ -2899,7 +2884,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
   :where(.help-grid) {
     grid-template-columns: minmax(0, 1fr);
   }
-  .tb-team-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .legal-toc nav { grid-template-columns: minmax(0, 1fr); }
   .legal-content { padding: 1rem; }
   .privacy-table { min-width: 520px; }
@@ -2919,7 +2903,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
     font-size: .64rem;
     letter-spacing: 0;
   }
-  .tb-team-slots { grid-template-columns: minmax(0, 1fr); }
   .legal-meta { flex-wrap: wrap; }
   .footer-directory-column { padding: .8rem; }
 }
