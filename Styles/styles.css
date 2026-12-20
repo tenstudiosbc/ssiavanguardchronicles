@@ -2641,7 +2641,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
   .section-title, .header-title {
     font-size: clamp(1.65rem, 8vw, 2.35rem);
   }
-  }
   .hero-ctas { width: 100%; }
   .hero-ctas > * { flex: 1 1 140px; }
   .hero-data-bar { flex-wrap: wrap; }
