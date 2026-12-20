@@ -204,3 +204,31 @@
   .help-card, .quick-links a { transition: none; }
   .loader-spinner { animation-duration: 2s; }
 }
+
+
+/* Current release bulletin and official Help Centre source links */
+.release-status-panel {
+  margin: 0 0 clamp(1.2rem, 3vw, 2rem);
+  padding: clamp(1rem, 2.5vw, 1.6rem);
+  border: 1px solid var(--border-bright);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(18,31,40,.96), rgba(8,17,23,.96));
+  box-shadow: 0 14px 36px rgba(0,0,0,.18);
+}
+.release-status-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; margin-bottom:1rem; }
+.release-status-heading h2 { margin:.3rem 0; color:var(--text); font-family:var(--f-head); }
+.release-status-heading p, .release-status-footnote { color:var(--text-dim); line-height:1.6; }
+.release-version { flex:0 0 auto; padding:.55rem .75rem; border:1px solid var(--border-bright); border-radius:7px; color:var(--accent); font:700 .72rem var(--f-mono); }
+.release-platform-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
+.platform-status { min-width:0; padding:1rem; border:1px solid var(--border); border-radius:9px; background:rgba(0,0,0,.16); }
+.platform-status-label { display:block; color:var(--text-muted); font:700 .68rem var(--f-mono); letter-spacing:.1em; }
+.platform-status strong { display:block; margin:.45rem 0; color:var(--text); font:700 1rem var(--f-head); }
+.platform-status p { margin:0; color:var(--text-dim); line-height:1.5; }
+.platform-online strong { color:#71e0b0; }
+.platform-investigating strong { color:#ffca70; }
+.platform-required strong { color:var(--accent); }
+.help-official-links { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:.9rem; }
+.help-official-links a, .help-source-link a { display:inline-flex; align-items:center; min-height:40px; padding:.55rem .75rem; border:1px solid var(--border-bright); border-radius:7px; color:var(--accent); background:rgba(0,255,153,.045); text-decoration:none; font:600 .74rem var(--f-mono); }
+.help-official-links a:hover, .help-source-link a:hover { background:var(--glow-a); border-color:var(--accent); }
+.help-source-link { margin-top:1rem !important; }
+@media(max-width:760px) { .release-platform-grid { grid-template-columns:minmax(0,1fr); } .release-status-heading { flex-direction:column; } }
