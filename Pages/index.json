@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "characters",
+    "title": "Agents & Characters | SSIA: Vanguard Chronicles",
+    "description": "Browse the complete SSIA Vanguard Chronicles agent roster. Discover unique operative abilities, stats, and recruit the perfect team for your mission.",
+    "path": "Pages/characters.html"
+  },
+  {
+    "slug": "helpcenter",
+    "title": "Help Center & FAQ | SSIA: Vanguard Chronicles",
+    "description": "Official Help Center for SSIA: Vanguard Chronicles. Find technical support, RPG Maker MV information, TSBCPlay and SSIAVerse guidance, save data assistance, Android and Windows troubleshooting, performance tips, and bug reporting instructions.",
+    "path": "Pages/helpcenter.html"
+  },
+  {
+    "slug": "organisation",
+    "title": "Organisations & Factions | SSIA: Vanguard Chronicles",
+    "description": "Browse the complete SSIA Vanguard Chronicles organisation database. Discover agencies, institutions, jurisdictions, headquarters, leadership, and operational details across Sierra Liudoxoya.",
+    "path": "Pages/organisation.html"
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy Policy | SSIA: Vanguard Chronicles",
+    "description": "Privacy Policy for the SSIA: Vanguard Chronicles website, SSIAVerse Account and supported game services.",
+    "path": "Pages/privacy.html"
+  },
+  {
+    "slug": "teambuilder",
+    "title": "Team Builder | SSIA: Vanguard Chronicles",
+    "description": "Build and customize your ultimate operative squad with the SSIA Team Builder. Assemble agents with unique abilities and export your roster.",
+    "path": "Pages/teambuilder.html"
+  },
+  {
+    "slug": "terms",
+    "title": "Terms of Use | SSIA: Vanguard Chronicles",
+    "description": "Terms of Use for the SSIA: Vanguard Chronicles website, SSIAVerse Account services, and related TSBC Games features.",
+    "path": "Pages/terms.html"
+  },
+  {
+    "slug": "worldmap",
+    "title": "World Map | SSIA: Vanguard Chronicles",
+    "description": "Explore the interactive Sierra Liudoxoya world map for SSIA Vanguard Chronicles. Zoom, drag, and inspect the fictional continent across nations, regions, and strategic locations.",
+    "path": "Pages/worldmap.html"
+  }
+]
