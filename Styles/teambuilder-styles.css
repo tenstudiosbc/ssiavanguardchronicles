@@ -1753,3 +1753,41 @@
     color: black;
   }
 }
+
+
+/* Team Builder responsive overrides migrated from the shared stylesheet */
+.tb-main-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, .85fr) minmax(0, 1.5fr);
+  gap: clamp(.8rem, 2vw, 1.25rem);
+}
+.tb-left-panel, .tb-right-panel { min-width: 0; }
+.tb-team-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 1fr));
+  gap: .7rem;
+}
+.tb-counter-table { min-width: 480px; }
+.tb-counter-info {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.tb-topbar { min-width: 0; }
+.tb-controls-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+}
+@media (max-width: 900px) {
+  .tb-main-grid { grid-template-columns: minmax(0, 1fr); }
+  .tb-left-panel { max-height: none; }
+}
+@media (max-width: 768px) {
+  .tb-topbar { flex-wrap: wrap; }
+  .tb-team-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 380px) {
+  .tb-team-slots { grid-template-columns: minmax(0, 1fr); }
+}
