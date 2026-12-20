@@ -7,3 +7,14 @@
 .brief-card, .spec-box, .banner-card, .news-article { min-width:0; }
 @media(max-width:768px){ .hero-data-bar { gap:.65rem; } .hero-stat { flex:1 1 120px; } }
 @media(max-width:560px){ .hero-sub { font-size:1rem; } .hero-stat { flex-basis:calc(50% - .65rem); } }
+
+
+/* News dispatch cards */
+.news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:1.1rem; }
+.news-article { padding:1.5rem; border:1px solid var(--border); border-radius:14px; background:linear-gradient(145deg,rgba(18,31,40,.94),rgba(10,18,24,.94)); box-shadow:0 14px 40px rgba(0,0,0,.18); }
+.news-article-tag { color:var(--accent); font: .75rem var(--f-mono); letter-spacing:.12em; text-transform:uppercase; }
+.news-article h3 { color:var(--text); font:700 1.35rem var(--f-head); margin:.6rem 0; }
+.news-article p { color:var(--text-dim); }
+.news-article-meta { margin-top:1.2rem; padding-top:.8rem; border-top:1px solid var(--border); color:var(--text-muted); font:.78rem var(--f-mono); }
+.news-article-meta span { padding:0 .4rem; color:var(--accent2); }
+.news-loading { color:var(--text-muted); }
