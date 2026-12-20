@@ -18,3 +18,50 @@
 .news-article-meta { margin-top:1.2rem; padding-top:.8rem; border-top:1px solid var(--border); color:var(--text-muted); font:.78rem var(--f-mono); }
 .news-article-meta span { padding:0 .4rem; color:var(--accent2); }
 .news-loading { color:var(--text-muted); }
+
+
+/* Windows requirements clarification */
+#requirements .specs-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  background: transparent;
+}
+#requirements .spec-box {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  min-width: 0;
+}
+#requirements .spec-row {
+  align-items: flex-start;
+  gap: 1rem;
+}
+#requirements .spec-row span:first-child {
+  flex: 0 0 38%;
+}
+#requirements .spec-row span:last-child {
+  min-width: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.requirements-note {
+  max-width: 900px;
+  margin: 1.25rem auto 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  background: var(--surface2);
+  color: var(--text-dim);
+  font-size: .95rem;
+  line-height: 1.7;
+}
+.requirements-note strong { color: var(--accent); }
+@media (max-width: 700px) {
+  #requirements .specs-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  #requirements .spec-row { flex-direction: column; gap: .15rem; }
+  #requirements .spec-row span:first-child { flex-basis: auto; }
+  #requirements .spec-row span:last-child { text-align: left; }
+  .requirements-note { padding: .85rem; font-size: .9rem; }
+}
