@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact TenStudios Broadcasting Community and TSBC Games. Submit general enquiries, game support requests, privacy questions, and website feedback.">
+  <meta name="author" content="Ten Studios BC">
+  <meta name="robots" content="index, follow">
+  <title>Contact Us | SSIA: Vanguard Chronicles</title>
+  <link rel="canonical" href="https://ssiavc.tenstudiosbc.my.id/Pages/contact.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Chakra+Petch:wght@300;400;500;600;700&family=Exo+2:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Styles/styles.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div id="navbar-container"></div>
+
+  <header class="contact-hero">
+    <div class="contact-hero-inner">
+      <span class="contact-eyebrow">TSBC COMMUNICATIONS // SECURE INTAKE</span>
+      <h1>Contact <span>Us</span></h1>
+      <p>Send an enquiry to TenStudios Broadcasting Community or TSBC Games. Choose the right department and prepare a message through Gmail.</p>
+    </div>
+  </header>
+
+  <main class="section-wrapper contact-page">
+    <section class="contact-layout" aria-label="Contact form and information">
+      <div class="contact-form-panel">
+        <div class="contact-panel-heading">
+          <div>
+            <span class="contact-kicker">OUTGOING CORRESPONDENCE</span>
+            <h2>Message Submission</h2>
+            <p>Complete the fields below. Your email application will open with the details filled in for you to review and send.</p>
+          </div>
+          <span class="contact-file-stamp" aria-hidden="true">TSBC<br>COMMS</span>
+        </div>
+
+        <div class="contact-routing-notice" role="note">
+          <strong>IMPORTANT — EMAIL ROUTING NOTICE</strong>
+          <p><b>en_support@tenstudiosbc.my.id</b> is our public-facing contact address and uses <b>Cloudflare Email Routing</b>. It forwards incoming messages; it is not the address from which our team normally replies.</p>
+          <p>Please verify the sender address when you receive a response:</p>
+          <ul>
+            <li><b>tenstudiosbc.id@gmail.com</b> — General TSBC PR Support and enquiries.</li>
+            <li><b>tengames.dev.id@gmail.com</b> — TSBC Games PR, SSIA:VC and game support.</li>
+          </ul>
+          <p>These are the official reply addresses. Check the full email address, not only the display name.</p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="contact-form-grid">
+            <div class="contact-field">
+              <label for="contact-name">YOUR NAME <span>*</span></label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Enter your name" required>
+            </div>
+            <div class="contact-field">
+              <label for="contact-email">YOUR EMAIL ADDRESS <span>*</span></label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+            </div>
+            <div class="contact-field contact-field-full">
+              <label for="contact-category">MESSAGE CATEGORY <span>*</span></label>
+              <select id="contact-category" name="category" required>
+                <option value="" selected disabled>Select the department or topic</option>
+                <option value="General TSBC Enquiry">General TSBC Enquiry — General PR and community matters</option>
+                <option value="TSBC Games / SSIA:VC Support">TSBC Games / SSIA:VC Support — Game, launcher and account assistance</option>
+                <option value="Privacy and Data Request">Privacy and Data Request — Personal information and privacy matters</option>
+                <option value="Website Feedback">Website Feedback — Website issues, corrections and suggestions</option>
+              </select>
+            </div>
+            <div class="contact-field contact-field-full">
+              <label for="contact-subject">SUBJECT <span>*</span></label>
+              <input id="contact-subject" name="subject" type="text" maxlength="140" placeholder="Briefly describe your enquiry" required>
+            </div>
+            <div class="contact-field contact-field-full">
+              <label for="contact-message">MESSAGE <span>*</span></label>
+              <textarea id="contact-message" name="message" rows="7" maxlength="5000" placeholder="Write your message here. Include relevant details, steps to reproduce an issue, or any reference information." required></textarea>
+              <div class="contact-message-meta"><span>Do not include passwords, one-time codes or recovery codes.</span><span id="contact-char-count">0 / 5000</span></div>
+            </div>
+          </div>
+
+          <label class="contact-consent">
+            <input type="checkbox" id="contact-privacy-consent" required>
+            <span>I have read the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>, and understand that this form prepares an email for me to review and send.</span>
+          </label>
+
+          <button class="contact-submit-button" type="submit">PREPARE EMAIL IN GMAIL <span aria-hidden="true">↗</span></button>
+          <p class="contact-submit-hint">This website does not transmit or send the form directly. Gmail will open with a pre-filled draft; you must review it and press Send.</p>
+          <div id="contact-result" class="contact-result" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+
+      <aside class="contact-side-panel">
+        <div class="contact-side-card">
+          <span class="contact-kicker">DIRECT CHANNEL</span>
+          <h2>Where should this go?</h2>
+          <p>Your category selects the appropriate official inbox. The public routing address is shown for transparency.</p>
+          <div class="contact-address-block">
+            <span>PUBLIC CONTACT ADDRESS</span>
+            <a href="mailto:en_support@tenstudiosbc.my.id">en_support@tenstudiosbc.my.id</a>
+            <small>Cloudflare Email Routing</small>
+          </div>
+          <div class="contact-address-block">
+            <span>GENERAL TSBC REPLIES</span>
+            <b>tenstudiosbc.id@gmail.com</b>
+          </div>
+          <div class="contact-address-block">
+            <span>TSBC GAMES REPLIES</span>
+            <b>tengames.dev.id@gmail.com</b>
+          </div>
+        </div>
+        <div class="contact-side-card contact-safety-card">
+          <span class="contact-kicker">BEFORE YOU SEND</span>
+          <h2>Correspondence guidance</h2>
+          <ul>
+            <li>Choose the closest matching category so your message reaches the right team.</li>
+            <li>For technical reports, include your platform, app/game version and clear reproduction steps.</li>
+            <li>Never send passwords, authentication codes or account recovery codes.</li>
+            <li>Allow reasonable time for a response. Do not submit sensitive personal information unless it is necessary.</li>
+          </ul>
+        </div>
+        <nav class="contact-legal-links" aria-label="Legal information">
+          <a href="privacy.html">PRIVACY POLICY <span>↗</span></a>
+          <a href="terms.html">TERMS OF USE <span>↗</span></a>
+          <a href="helpcenter.html">HELP CENTRE <span>↗</span></a>
+        </nav>
+      </aside>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+  <div id="toaster" aria-live="polite"></div>
+  <script src="../Scripts/component-loader.js" defer></script>
+  <script src="../Scripts/scripts.js" defer></script>
+  <script>
+    (() => {
+      const form = document.getElementById('contact-form');
+      if (!form) return;
+
+      const count = document.getElementById('contact-char-count');
+      const message = document.getElementById('contact-message');
+      const result = document.getElementById('contact-result');
+      const category = document.getElementById('contact-category');
+
+      const destinations = {
+        'General TSBC Enquiry': 'tenstudiosbc.id@gmail.com',
+        'TSBC Games / SSIA:VC Support': 'tengames.dev.id@gmail.com',
+        'Privacy and Data Request': 'tenstudiosbc.id@gmail.com',
+        'Website Feedback': 'tenstudiosbc.id@gmail.com'
+      };
+
+      message.addEventListener('input', () => {
+        count.textContent = message.value.length + ' / 5000';
+      });
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        result.hidden = true;
+
+        if (!form.reportValidity()) return;
+
+        const selectedCategory = category.value;
+        const recipient = destinations[selectedCategory];
+        if (!recipient) {
+          category.focus();
+          return;
+        }
+
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value.trim();
+        const body = [
+          'Hello TSBC Team,',
+          '',
+          'Name: ' + name,
+          'Reply email: ' + email,
+          'Category: ' + selectedCategory,
+          '',
+          'Message:',
+          message.value.trim(),
+          '',
+          '—',
+          'Submitted via the SSIA: Vanguard Chronicles Contact Us page.'
+        ].join('\n');
+
+        const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' +
+          encodeURIComponent(recipient) + '&su=' +
+          encodeURIComponent('[TSBC Contact] ' + subject) + '&body=' +
+          encodeURIComponent(body);
+
+        const opened = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+        result.hidden = false;
+        if (opened) {
+          result.textContent = 'Gmail has been opened with your message prepared. Review the recipient and content, then press Send in Gmail.';
+        } else {
+          result.innerHTML = 'Your browser blocked the Gmail window. <a href="' + gmailUrl + '" target="_blank" rel="noopener noreferrer">Open your prepared Gmail draft</a>.';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
