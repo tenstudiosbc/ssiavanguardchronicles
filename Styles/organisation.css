@@ -1,0 +1,8 @@
+/* Organisations & Factions page-only refinements. */
+.organisation-section, .organisations-topbar, .organisations-grid { min-width:0; }
+.organisations-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); gap:clamp(.8rem,2vw,1.2rem); }
+.organisations-topbar { display:flex; align-items:center; flex-wrap:wrap; gap:.8rem; }
+.organisations-topbar .search-wrap { flex:1 1 240px; min-width:min(100%,220px); }
+.organisations-topbar input { width:100%; min-width:0; }
+.faction-empty-state { min-width:0; overflow-wrap:anywhere; }
+@media(max-width:560px){ .organisations-grid { grid-template-columns:minmax(0,1fr); } }
