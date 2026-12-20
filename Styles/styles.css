@@ -2172,29 +2172,11 @@ body { min-width: 320px; overflow-x: clip; }
   .footer-directory-column:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
-  .legal-hero { padding-top: 6.3rem; }
-  .legal-layout {
-    width: calc(100% - 1.1rem);
-    gap: .8rem;
-    margin-bottom: 2.5rem;
-  }
-  .legal-toc, .legal-content { border-radius: 12px; }
-  .legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .12rem; }
-  .legal-toc a { min-height: 42px; font-size: .84rem; }
-  .legal-meta { font-size: .66rem; gap: .35rem .7rem; }
-  .legal-content p, .legal-content li { line-height: 1.68; }
   .footer-directory { grid-template-columns: minmax(0, 1fr); }
   .footer-directory-column:last-child { grid-column: auto; }
   .footer-page-directory-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 360px) {
-  .legal-kicker { font-size: .64rem; letter-spacing: .08em; }
-  .legal-hero h1 { font-size: 2rem; }
-  .legal-toc nav, .footer-page-directory-list { grid-template-columns: minmax(0, 1fr); }
-  .legal-content { padding: .85rem; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .legal-toc a { transition: none; }
 }
 
 
@@ -2579,22 +2561,20 @@ section {
 }
 :where(.search-wrap input, .tb-search input) { width: 100%; min-width: 0; }
 
-.tb-counter-table, .privacy-table {
+.tb-counter-table {
   width: 100%;
   border-collapse: collapse;
 }
-.tb-counter-info, .privacy-table-wrap { max-width: 100%; overflow-x: auto; }
+.tb-counter-info { max-width: 100%; overflow-x: auto; }
 
 /* Tables, code and long technical content should scroll inside their panels. */
-:where(.privacy-table-wrap, pre, .table-responsive) {
+:where(pre, .table-responsive) {
   max-width: 100%;
   overflow-x: auto;
   overscroll-behavior-x: contain;
 }
 pre, code { overflow-wrap: anywhere; }
 :where(table) { max-width: 100%; }
-.privacy-table { min-width: 520px; }
-
 /* Shared form controls and action buttons */
 :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
   min-height: var(--control-height);
