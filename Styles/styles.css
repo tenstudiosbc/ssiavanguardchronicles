@@ -2854,3 +2854,282 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a[aria-c
 @media (prefers-reduced-motion: reduce) {
   .nav-resources-dropdown a { transition: none; }
 }
+
+
+/* =========================================================
+   RESPONSIVE SYSTEM — FINAL ADAPTIVE LAYOUT PASS
+   Keeps existing page markup and JavaScript hooks unchanged.
+   Contact-specific form styling remains in Styles/contact.css.
+   ========================================================= */
+
+/* Fluid sizing and safer defaults */
+:root {
+  --content-max: 1240px;
+  --content-gutter: clamp(.85rem, 3.5vw, 3rem);
+  --section-space: clamp(2.8rem, 6vw, 5.5rem);
+  --control-height: 44px;
+}
+html { scroll-padding-top: 6.5rem; }
+body { min-width: 320px; overflow-x: clip; }
+#navbar-container { min-height: 72px; }
+img, video, iframe, canvas, svg { max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { max-width: 100%; }
+button, a, input, select, textarea { touch-action: manipulation; }
+:where(.section-wrapper, .legal-layout, .characters-section, .helpcenter-section,
+       .organisation-section, .worldmap-section, .teambuilder-section) {
+  min-width: 0;
+}
+:where(.section-wrapper, .legal-layout) {
+  width: min(var(--content-max), calc(100% - 2 * var(--content-gutter)));
+  margin-inline: auto;
+}
+:where(.section-wrapper section) {
+  width: 100%;
+  max-width: var(--content-max);
+  min-width: 0;
+}
+:where(.section-header, .header-content, .contact-layout, .contact-form-grid,
+       .tb-main-grid, .tb-topbar, .worldmap-shell, .map-toolbar) > * {
+  min-width: 0;
+}
+:where(p, li, td, th, a, button, label, h1, h2, h3, h4) {
+  overflow-wrap: anywhere;
+}
+:where(input, select, textarea) { font: inherit; }
+
+/* Consistent responsive section rhythm */
+section {
+  padding: var(--section-space) var(--content-gutter);
+}
+.section-wrapper { padding-inline: 0; }
+.section-header { gap: clamp(.65rem, 2vw, 1.25rem); }
+.section-title, .header-title, .legal-hero h1 {
+  font-size: clamp(1.8rem, 4.5vw, 3.35rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.header-subtitle, .hero-sub, .map-description {
+  max-width: 68ch;
+  text-wrap: pretty;
+}
+
+/* Shared card and content surfaces */
+:where(.brief-card, .spec-box, .banner-card, .news-article, .help-card,
+       .notice-panel, .character-card, .tb-left-panel, .tb-right-panel,
+       .tb-team-display, .tb-team-strength, .map-panel, .contact-form-panel,
+       .contact-side-card, .legal-content, .legal-toc) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+:where(.brief-card, .spec-box, .banner-card, .news-article, .help-card,
+       .notice-panel, .character-card, .tb-left-panel, .tb-right-panel,
+       .tb-team-display, .tb-team-strength, .map-panel, .legal-content,
+       .legal-toc) {
+  border-radius: var(--radius-md);
+}
+:where(.brief-card, .spec-box, .help-card, .notice-panel, .legal-content) {
+  padding: clamp(1rem, 2.5vw, 2rem);
+}
+
+/* Content grids: use minmax(0, 1fr) to prevent long text forcing overflow. */
+:where(.specs-grid, .banners-grid, .news-grid, .characters-grid,
+       .help-grid, .organisations-grid, .faction-grid) {
+  display: grid;
+  grid-template-columns: repeat( auto-fit, minmax(min(100%, 260px), 1fr) );
+  gap: clamp(.8rem, 2vw, 1.25rem);
+  min-width: 0;
+}
+:where(.character-card, .help-card, .banner-card, .news-article) {
+  height: 100%;
+  min-width: 0;
+}
+:where(.character-card img, .portrait img, .banner-card img) {
+  max-width: 100%;
+  object-fit: cover;
+}
+:where(.characters-topbar, .helpcenter-topbar, .organisations-topbar) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem;
+}
+:where(.search-wrap, .tb-search) {
+  min-width: min(100%, 220px);
+  max-width: 100%;
+}
+:where(.search-wrap input, .tb-search input) { width: 100%; min-width: 0; }
+
+/* Team Builder: preserve a useful two-panel workspace until tablet width. */
+.tb-main-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, .85fr) minmax(0, 1.5fr);
+  gap: clamp(.8rem, 2vw, 1.25rem);
+}
+.tb-left-panel, .tb-right-panel { min-width: 0; }
+.tb-team-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 1fr));
+  gap: .7rem;
+}
+.tb-counter-table, .privacy-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.tb-counter-info, .privacy-table-wrap { max-width: 100%; overflow-x: auto; }
+.tb-counter-table { min-width: 480px; }
+
+/* World map: allow the map viewport to shrink without stretching its image. */
+.worldmap-shell, .worldmap-viewport, .worldmap-stage {
+  min-width: 0;
+  max-width: 100%;
+}
+.worldmap-viewport { overflow: auto; overscroll-behavior: contain; }
+.worldmap-image { max-width: none; height: auto; }
+.map-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.map-control { min-height: var(--control-height); }
+
+/* Tables, code and long technical content should scroll inside their panels. */
+:where(.privacy-table-wrap, .tb-counter-info, pre, .table-responsive) {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+pre, code { overflow-wrap: anywhere; }
+:where(table) { max-width: 100%; }
+.privacy-table { min-width: 520px; }
+
+/* Shared form controls and action buttons */
+:where(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+  min-height: var(--control-height);
+  min-width: 0;
+  max-width: 100%;
+}
+:where(button, .btn-primary, .btn-ghost, .tb-btn, .btn-char-action) {
+  min-height: 42px;
+}
+:where(.hero-ctas, .char-actions, .news-article-actions, .tb-controls-left) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+}
+:where(.hero-ctas, .char-actions) > * { max-width: 100%; }
+
+/* Footer adapts by available width rather than fixed column assumptions. */
+.site-footer { min-width: 0; }
+.footer-directory {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  align-items: stretch;
+}
+.footer-directory-column { min-width: 0; }
+.footer-page-directory-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+}
+footer.site-footer .footer-directory .footer-page-directory-list > li > a {
+  min-width: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  :root { --content-gutter: 1.15rem; }
+  .tb-main-grid { grid-template-columns: minmax(0, 1fr); }
+  .tb-left-panel { max-height: none; }
+  .legal-layout { grid-template-columns: minmax(0, 1fr); }
+  .legal-toc { position: static; max-height: none; }
+  .footer-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-directory-column:last-child { grid-column: 1 / -1; }
+}
+
+/* Mobile navigation and stacked page layouts */
+@media (max-width: 768px) {
+  :root { --content-gutter: .9rem; --section-space: 3rem; }
+  #navbar-container { min-height: 64px; }
+  .site-navbar { min-height: 64px; }
+  .site-navbar .nav-links {
+    width: 100%;
+    max-width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .site-navbar .nav-links.active {
+    max-height: min(78svh, 720px);
+  }
+  .site-navbar .nav-links > li { min-width: 0; }
+  .site-navbar .nav-links > li > a,
+  .site-navbar .nav-resources-menu summary {
+    min-height: 48px;
+  }
+  .site-navbar .ssiavc-download-game-button {
+    min-height: 40px;
+    padding-inline: .75rem;
+    font-size: .72rem;
+  }
+  .hamburger-menu { flex: 0 0 44px; }
+  :where(.section-header, .header-content) {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .section-line { min-width: 0; }
+  .tb-topbar { flex-wrap: wrap; }
+  .tb-team-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .worldmap-viewport { max-height: 72svh; }
+  .legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-directory { grid-template-columns: minmax(0, 1fr); }
+  .footer-directory-column:last-child { grid-column: auto; }
+}
+
+/* Small phones */
+@media (max-width: 560px) {
+  :root { --content-gutter: .75rem; --section-space: 2.5rem; }
+  .section-title, .header-title, .legal-hero h1 {
+    font-size: clamp(1.65rem, 8vw, 2.35rem);
+  }
+  .hero-ctas { width: 100%; }
+  .hero-ctas > * { flex: 1 1 140px; }
+  .hero-data-bar { flex-wrap: wrap; }
+  :where(.characters-grid, .help-grid, .organisations-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tb-team-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .legal-toc nav { grid-template-columns: minmax(0, 1fr); }
+  .legal-content { padding: 1rem; }
+  .privacy-table { min-width: 520px; }
+  .footer-page-directory-list { grid-template-columns: minmax(0, 1fr); }
+  :where(.btn-primary, .btn-ghost, .tb-btn) {
+    max-width: 100%;
+    white-space: normal;
+  }
+}
+
+/* Very narrow phones */
+@media (max-width: 380px) {
+  .site-navbar { padding-inline: .45rem; gap: .25rem; }
+  .site-navbar .nav-logo-image { max-width: 82px; }
+  .site-navbar .ssiavc-download-game-button {
+    padding-inline: .55rem;
+    font-size: .64rem;
+    letter-spacing: 0;
+  }
+  .tb-team-slots { grid-template-columns: minmax(0, 1fr); }
+  .legal-meta { flex-wrap: wrap; }
+  .footer-directory-column { padding: .8rem; }
+}
+
+/* Respect reduced motion and avoid hover-only feedback on touch screens. */
+@media (hover: none) {
+  :where(a, button, .brief-card, .character-card, .help-card):hover {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
