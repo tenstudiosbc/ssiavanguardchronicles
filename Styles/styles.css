@@ -1601,7 +1601,7 @@ button:hover, .btn:hover, [role="button"]:hover { transform: translateY(-2px); }
 .section-title { font-family: var(--f-head); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.12; letter-spacing: -.025em; }
 .section-line { background: linear-gradient(90deg, var(--accent), rgba(99,230,209,0)); height: 2px; margin-top: 1rem; max-width: 220px; }
 .section-divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(99,230,209,.25), transparent); }
-.brief-card, .spec-box, .banner-card, .character-card, .faction-card, .map-panel, .team-builder-panel {
+.brief-card, .spec-box, .banner-card, .character-card, .faction-card, .team-builder-panel {
   border: 1px solid var(--border); border-radius: 14px;
   background: linear-gradient(145deg, rgba(18,31,40,.94), rgba(10,18,24,.94));
   box-shadow: 0 14px 40px rgba(0,0,0,.18);
@@ -2696,7 +2696,7 @@ button, a, input, select, textarea { touch-action: manipulation; }
   max-width: var(--content-max);
   min-width: 0;
 }
-:where(.section-header, .header-content, .contact-layout, .contact-form-grid, .worldmap-shell, .map-toolbar) > * {
+:where(.section-header, .header-content, .contact-layout, .contact-form-grid) > * {
   min-width: 0;
 }
 :where(p, li, td, th, a, button, label, h1, h2, h3, h4) {
@@ -2715,21 +2715,21 @@ section {
   line-height: 1.08;
   text-wrap: balance;
 }
-.header-subtitle, .hero-sub, .map-description {
+.header-subtitle, .hero-sub {
   max-width: 68ch;
   text-wrap: pretty;
 }
 
 /* Shared card and content surfaces */
 :where(.brief-card, .spec-box, .banner-card, .news-article,
-       .notice-panel, .character-card, .map-panel, .contact-form-panel,
+       .notice-panel, .character-card, .contact-form-panel,
        .contact-side-card, .legal-content, .legal-toc) {
   min-width: 0;
   overflow-wrap: anywhere;
 }
 :where(.brief-card, .spec-box, .banner-card, .news-article,
        .notice-panel, .character-card, .tb-left-panel, .tb-right-panel,
-       .tb-team-display, .tb-team-strength, .map-panel, .legal-content,
+       .tb-team-display, .tb-team-strength, .legal-content,
        .legal-toc) {
   border-radius: var(--radius-md);
 }
@@ -2773,16 +2773,6 @@ section {
   border-collapse: collapse;
 }
 .tb-counter-info, .privacy-table-wrap { max-width: 100%; overflow-x: auto; }
-
-/* World map: allow the map viewport to shrink without stretching its image. */
-.worldmap-shell, .worldmap-viewport, .worldmap-stage {
-  min-width: 0;
-  max-width: 100%;
-}
-.worldmap-viewport { overflow: auto; overscroll-behavior: contain; }
-.worldmap-image { max-width: none; height: auto; }
-.map-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
-.map-control { min-height: var(--control-height); }
 
 /* Tables, code and long technical content should scroll inside their panels. */
 :where(.privacy-table-wrap, pre, .table-responsive) {
@@ -2866,8 +2856,7 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
     flex-wrap: wrap;
   }
   .section-line { min-width: 0; }
-  .worldmap-viewport { max-height: 72svh; }
-  .legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-directory { grid-template-columns: minmax(0, 1fr); }
   .footer-directory-column:last-child { grid-column: auto; }
 }
