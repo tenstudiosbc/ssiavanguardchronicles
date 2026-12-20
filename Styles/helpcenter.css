@@ -1,0 +1,10 @@
+/* Help Centre page-only layout and responsive behaviour. */
+.helpcenter-section, .helpcenter-topbar, .help-grid { min-width:0; }
+.help-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:clamp(.8rem,2vw,1.2rem); }
+.help-card { min-width:0; height:100%; }
+.helpcenter-topbar { display:flex; align-items:center; flex-wrap:wrap; gap:.8rem; }
+.helpcenter-topbar .search-wrap { flex:1 1 240px; min-width:min(100%,220px); }
+.helpcenter-topbar input { width:100%; min-width:0; }
+.help-list { padding-left:1.2rem; }
+.help-list li { overflow-wrap:anywhere; }
+@media(max-width:560px){ .help-grid { grid-template-columns:minmax(0,1fr); } .help-card { padding:1rem; } }
