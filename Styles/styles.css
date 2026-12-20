@@ -1506,8 +1506,6 @@ footer p strong,
 }
 
 
-
-
 /* =========================================================
    SSIA: VANGUARD CHRONICLES — SITE-WIDE VISUAL REFRESH
    Layered overrides: preserves existing markup and behavior.
@@ -2194,7 +2192,6 @@ body { min-width: 320px; overflow-x: clip; }
   .legal-hero h1 { font-size: 2rem; }
   .legal-toc nav, .footer-page-directory-list { grid-template-columns: minmax(0, 1fr); }
   .legal-content { padding: .85rem; }
-  .privacy-table { min-width: 520px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .legal-toc a { transition: none; }
@@ -2282,11 +2279,9 @@ body { min-width: 320px; overflow-x: clip; }
   font-size: .86rem;
 }
 @media (max-width: 900px) {
-  .legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+  }
 @media (max-width: 600px) {
-  .legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .legal-toc a { min-height: 44px; padding: .62rem .7rem; font-size: .82rem; }
+    .legal-toc a { min-height: 44px; padding: .62rem .7rem; font-size: .82rem; }
   .footer-directory .footer-nav a { flex: 1 1 calc(50% - .55rem); }
   .footer-page-directory-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -2308,8 +2303,6 @@ body { min-width: 320px; overflow-x: clip; }
   .footer-directory .footer-nav a,
   .footer-page-directory-list a { transition: none; }
 }
-
-
 
 
 /* FOOTER DIRECTORY BUTTON OVERRIDE
@@ -2586,10 +2579,6 @@ section {
 }
 :where(.search-wrap input, .tb-search input) { width: 100%; min-width: 0; }
 
-/* Team Builder: preserve a useful two-panel workspace until tablet width. */
-
-
-
 .tb-counter-table, .privacy-table {
   width: 100%;
   border-collapse: collapse;
@@ -2640,7 +2629,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
 /* Tablet */
 @media (max-width: 900px) {
   :root { --content-gutter: 1.15rem; }
-  .legal-layout { grid-template-columns: minmax(0, 1fr); }
   .footer-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-directory-column:last-child { grid-column: 1 / -1; }
 }
@@ -2677,7 +2665,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
     flex-wrap: wrap;
   }
   .section-line { min-width: 0; }
-.legal-toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-directory { grid-template-columns: minmax(0, 1fr); }
   .footer-directory-column:last-child { grid-column: auto; }
 }
@@ -2694,8 +2681,6 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
   :where(.help-grid) {
     grid-template-columns: minmax(0, 1fr);
   }
-  .legal-content { padding: 1rem; }
-  .privacy-table { min-width: 520px; }
   .footer-page-directory-list { grid-template-columns: minmax(0, 1fr); }
   :where(.btn-primary, .btn-ghost, .tb-btn) {
     max-width: 100%;
