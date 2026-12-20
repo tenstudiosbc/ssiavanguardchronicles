@@ -462,3 +462,33 @@ body.worldmap-nav-open #navbar-container ul {
     height: 42px;
   }
 }
+
+
+/* Responsive viewport and controls migrated from the global stylesheet */
+.worldmap-shell, .worldmap-viewport, .worldmap-stage {
+  min-width: 0;
+  max-width: 100%;
+}
+.worldmap-viewport {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.worldmap-image {
+  max-width: none;
+  height: auto;
+}
+.map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+}
+.map-control { min-height: var(--control-height, 44px); }
+@media (max-width: 768px) {
+  .worldmap-viewport { max-height: 72svh; }
+}
+@media (max-width: 560px) {
+  .worldmap-viewport { max-height: 68svh; }
+  .map-toolbar { gap: .45rem; }
+  .map-control { min-height: 44px; }
+}
