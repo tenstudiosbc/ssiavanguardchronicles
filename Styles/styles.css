@@ -2722,32 +2722,31 @@ section {
 }
 
 /* Shared card and content surfaces */
-:where(.brief-card, .spec-box, .banner-card, .news-article, .help-card,
+:where(.brief-card, .spec-box, .banner-card, .news-article,
        .notice-panel, .character-card, .tb-left-panel, .tb-right-panel,
        .tb-team-display, .tb-team-strength, .map-panel, .contact-form-panel,
        .contact-side-card, .legal-content, .legal-toc) {
   min-width: 0;
   overflow-wrap: anywhere;
 }
-:where(.brief-card, .spec-box, .banner-card, .news-article, .help-card,
+:where(.brief-card, .spec-box, .banner-card, .news-article,
        .notice-panel, .character-card, .tb-left-panel, .tb-right-panel,
        .tb-team-display, .tb-team-strength, .map-panel, .legal-content,
        .legal-toc) {
   border-radius: var(--radius-md);
 }
-:where(.brief-card, .spec-box, .help-card, .notice-panel, .legal-content) {
+:where(.brief-card, .spec-box, .notice-panel, .legal-content) {
   padding: clamp(1rem, 2.5vw, 2rem);
 }
 
 /* Content grids: use minmax(0, 1fr) to prevent long text forcing overflow. */
-:where(.specs-grid, .banners-grid, .news-grid, .characters-grid,
-       .help-grid, .organisations-grid, .faction-grid) {
+:where(.specs-grid, .banners-grid, .news-grid, .characters-grid, .organisations-grid, .faction-grid) {
   display: grid;
   grid-template-columns: repeat( auto-fit, minmax(min(100%, 260px), 1fr) );
   gap: clamp(.8rem, 2vw, 1.25rem);
   min-width: 0;
 }
-:where(.character-card, .help-card, .banner-card, .news-article) {
+:where(.character-card, .banner-card, .news-article) {
   height: 100%;
   min-width: 0;
 }
@@ -2755,7 +2754,7 @@ section {
   max-width: 100%;
   object-fit: cover;
 }
-:where(.characters-topbar, .helpcenter-topbar, .organisations-topbar) {
+:where(.characters-topbar, .organisations-topbar) {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -2927,7 +2926,7 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
 
 /* Respect reduced motion and avoid hover-only feedback on touch screens. */
 @media (hover: none) {
-  :where(a, button, .brief-card, .character-card, .help-card):hover {
+  :where(a, button, .brief-card, .character-card):hover {
     transform: none;
   }
 }
