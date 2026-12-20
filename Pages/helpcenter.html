@@ -1039,6 +1039,10 @@
         aria-label="Help Center Quick Links"
       >
 
+        <a href="#release-status">RELEASE STATUS</a>
+        <a href="#game-content">CURRENT CONTENT</a>
+        <a href="#android-incident">ANDROID STATUS</a>
+        <a href="#game-systems">GAME SYSTEMS</a>
         <a href="#rpg-maker-mv">
           RPG MAKER MV
         </a>
@@ -1094,6 +1098,36 @@
       <!-- =====================================================
            SEARCH BAR
            ===================================================== -->
+
+      <!-- CURRENT RELEASE STATUS -->
+      <section class="release-status-panel reveal" id="release-status" aria-labelledby="release-status-title">
+        <div class="release-status-heading">
+          <div>
+            <span class="help-card-kicker">TSBC GAMES / LIVE SERVICE BULLETIN</span>
+            <h2 id="release-status-title">Current Release Status</h2>
+            <p>Information below reflects the latest published platform and development notices available from TSBC Games.</p>
+          </div>
+          <span class="release-version">VERSION 1.1.2</span>
+        </div>
+        <div class="release-platform-grid">
+          <article class="platform-status platform-online">
+            <span class="platform-status-label">WINDOWS PC</span>
+            <strong>Operational</strong>
+            <p>Version <b>1.1.2.3-RWin</b> is playable through TSBCPlay.</p>
+          </article>
+          <article class="platform-status platform-investigating">
+            <span class="platform-status-label">ANDROID</span>
+            <strong>Under investigation</strong>
+            <p>Game-freezing during startup or loading remains unresolved. No confirmed recovery fix has been announced.</p>
+          </article>
+          <article class="platform-status platform-required">
+            <span class="platform-status-label">TSBCPLAY</span>
+            <strong>Update required</strong>
+            <p>Install launcher version <b>1.0.7Canary1</b> before launching the Windows game.</p>
+          </article>
+        </div>
+        <p class="release-status-footnote">Platform availability can change. Check the official incident notice and release notes before reinstalling or changing save files.</p>
+      </section>
 
       <div class="helpcenter-topbar reveal">
 
@@ -1335,17 +1369,29 @@
 
             <p>
 
-              TSBCPlay is the Windows launcher and
-              distribution platform for supported TSBC Games
-              titles. It provides the supported desktop
-              route for accessing SSIA: Vanguard Chronicles
-              on Windows.
+              TSBCPlay is the required Windows launcher and
+              distribution platform for SSIA: Vanguard Chronicles.
+              The currently published Windows 1.1.2 build requires
+              TSBCPlay 1.0.7Canary1. This launcher update is
+              mandatory for supported TSBCPlay games, not only SSIA:VC.
 
             </p>
 
 
             <ul class="help-list">
 
+              <li>
+                Open Settings (gear icon) from the launcher sidebar,
+                choose Update, then select Check for Update under TSBCPlay.
+              </li>
+              <li>
+                Update to version 1.0.7Canary1, then select
+                SSIA: Vanguard Chronicles and choose Download / Update.
+              </li>
+              <li>
+                Confirm the installed game build is 1.1.2.3-RWin
+                before selecting Play.
+              </li>
               <li>
                 Install TSBCPlay using the official TSBC Games
                 distribution source.
@@ -1760,17 +1806,32 @@
 
             <p>
 
-              The Android edition of
-              SSIA: Vanguard Chronicles uses the
-              RPG Maker MV-based development platform and
-              is distributed through official TSBC Games
-              release channels.
+              The Android edition uses the same RPG Maker MV
+              development foundation as the Windows release.
+              However, the 1.1.2 Android client is currently
+              under investigation because some devices can
+              freeze during game initialization or map loading.
+              There is no confirmed public fix at this time.
 
             </p>
 
 
             <ul class="help-list">
 
+              <li>
+                If you already have 1.1.2 installed and encounter
+                a freeze or black screen, report the device model,
+                Android version, app build, and where the freeze occurs.
+              </li>
+              <li>
+                Avoid repeatedly reinstalling or deleting local
+                game data as a workaround; preserve relevant files
+                and follow a confirmed TSBC recovery instruction.
+              </li>
+              <li>
+                Check the official incident report for investigation
+                updates before attempting another installation.
+              </li>
               <li>
                 Download the Android build only from an
                 official TSBC Games distribution source.
@@ -1809,6 +1870,55 @@
         </article>
 
 
+        <!-- CURRENT GAME CONTENT -->
+        <article class="help-card reveal" id="game-content" data-keywords="1.1.2 phase 1 phase 2 bellemaire leivonia chapter act encrypted silence steel veins blind detective content story quest regions updates">
+          <div class="help-card-inner">
+            <span class="help-card-kicker">CONTENT DATABASE / 009</span>
+            <h2>Current Game Content — Version 1.1.2</h2>
+            <p>Version 1.1.2 continues the story across Bellemaire and Leivonia. Content availability may depend on story progression and prerequisite quests.</p>
+            <ul class="help-list">
+              <li><b>Bellemaire — Chapter 2, Act 1: Blind Detective.</b> Available as an episodic quest in the 1.1.2 content rollout.</li>
+              <li><b>Leivonia — Chapter 1, Act 2: Steel Veins.</b> Continue the Leivonia storyline after meeting its chapter prerequisites.</li>
+              <li><b>Leivonia — Chapter 1, Act 3: Encrypted Silence.</b> Follow the in-game quest unlock requirements; complete the preceding act first.</li>
+              <li>New and redesigned locations include Leivonia Downtown, the Mayor's Office, Little Hansa, the Little Hansa Nuclear Power Plant, the Apartment, and the Mittlemazigste Field Office underground car park.</li>
+              <li>Check the in-game quest log and official release notes for the latest unlock conditions and content availability.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- GAMEPLAY SYSTEMS -->
+        <article class="help-card reveal" id="game-systems" data-keywords="gameplay agent warrant stamina energy search raid bodygear character level materials concedation gacha party team weather world level">
+          <div class="help-card-inner">
+            <span class="help-card-kicker">GAMEPLAY DATABASE / 010</span>
+            <h2>Gameplay Systems and Progression</h2>
+            <p>The MV release brings together exploration, character progression, party management and tactical combat. Some systems continue to receive updates or remain in development.</p>
+            <ul class="help-list">
+              <li><b>Agent's Warrant:</b> the current stamina / energy system. Its planned use includes claiming Search and Raid rewards.</li>
+              <li><b>Search and Raid rewards:</b> character level-up materials and Bodygear reward functionality has been described as work in progress; availability may be limited by build.</li>
+              <li><b>Party management:</b> create and manage multiple teams, with up to four characters per team.</li>
+              <li><b>Concedation:</b> the game's character and weapon recruitment system.</li>
+              <li><b>Regional weather:</b> regions have their own weather presentation. Visual effects and lighting can depend on graphics settings.</li>
+              <li>For a feature that appears missing, check the current version's release notes before reporting it as a bug.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ANDROID INCIDENT STATUS -->
+        <article class="help-card reveal" id="android-incident" data-keywords="android freeze freezing black screen startup loading map 1.1.2 incident 2026 112 crash investigation">
+          <div class="help-card-inner">
+            <span class="help-card-kicker">TECHNICAL BULLETIN / 011</span>
+            <h2>Android 1.1.2 — Known Loading Issue</h2>
+            <p>TSBC Games has published an incident report covering freezes during new-game initialization, loading and map rendering. The issue has also been reported on some browser deployments; Android recovery remains under investigation.</p>
+            <ul class="help-list">
+              <li>This incident affects 1.1.2 and corrective builds including 1.1.2.2 and 1.1.2.3, according to the published report.</li>
+              <li>Removing one affected New Game sequence step did not fully resolve the freeze, so the root cause is not confirmed.</li>
+              <li>Do not assume a fresh install, cache clearing, or repeated reinstall will fix the issue.</li>
+              <li>When reporting, include your device model, Android version, exact app build, whether the screen is black or frozen, and the last screen you saw.</li>
+              <li>Preserve local saves and relevant installation information. Do not send passwords, authentication codes, or private account credentials.</li>
+            </ul>
+          </div>
+        </article>
+
         <!-- ===================================================
              009 — BUG REPORTS
              =================================================== -->
@@ -1839,7 +1949,7 @@
           <div class="help-card-inner">
 
             <span class="help-card-kicker">
-              FIELD REPORT / 009
+              FIELD REPORT / 012
             </span>
 
 
@@ -1948,8 +2058,12 @@
           Important Notice:
         </strong>
 
-        Always read the official release notes before
-        updating SSIA: Vanguard Chronicles.
+        <b>Current platform note:</b> Windows is operational on
+        version 1.1.2.3-RWin with TSBCPlay 1.0.7Canary1.
+        Android 1.1.2 remains under investigation for a game-freezing
+        issue; do not treat Android availability as fully restored.
+        Always read the official release notes and incident reports
+        before updating or reinstalling.
 
         Updates may introduce new content, balance changes,
         events, engine changes, launcher changes, account
