@@ -1,0 +1,9 @@
+/* Homepage-only layout refinements. Shared tokens and components come from styles.css. */
+.home-page, #hero, #about, #gameplay, #world, #banners, #news, #requirements { min-width: 0; }
+.hero-header-image { display:block; max-width:100%; height:auto; }
+.hero-sub { width:min(68ch,100%); margin-inline:auto; text-wrap:pretty; }
+.hero-data-bar { display:flex; flex-wrap:wrap; justify-content:center; gap:clamp(.6rem,2vw,1.2rem); }
+.banners-grid, .news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:clamp(.8rem,2vw,1.25rem); }
+.brief-card, .spec-box, .banner-card, .news-article { min-width:0; }
+@media(max-width:768px){ .hero-data-bar { gap:.65rem; } .hero-stat { flex:1 1 120px; } }
+@media(max-width:560px){ .hero-sub { font-size:1rem; } .hero-stat { flex-basis:calc(50% - .65rem); } }
