@@ -286,11 +286,6 @@
 
 
 /* Legal-specific navigation controls */
-.legal-toc {
-    position: static;
-    max-height: none;
-    overflow: visible;
-  }
 .legal-toc nav {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
