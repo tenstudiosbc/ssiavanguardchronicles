@@ -2175,11 +2175,9 @@ body { min-width: 320px; overflow-x: clip; }
 }
 
 
-/* BUTTON-STYLE NAVIGATION PATCH
-   Navigation remains semantic links for accessibility, but is rendered
-   as tactile button controls rather than plain underlined text.
-*/
-
+/* Footer navigation links retain button-like styling; legal navigation is page-scoped. */
+.footer-directory .footer-nav a,
+.footer-page-directory-list a {
   display: inline-flex;
   align-items: center;
   justify-content: flex-start;
@@ -2640,8 +2638,9 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
 /* Small phones */
 @media (max-width: 560px) {
   :root { --content-gutter: .75rem; --section-space: 2.5rem; }
-
+  .section-title, .header-title {
     font-size: clamp(1.65rem, 8vw, 2.35rem);
+  }
   }
   .hero-ctas { width: 100%; }
   .hero-ctas > * { flex: 1 1 140px; }
