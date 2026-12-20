@@ -1042,6 +1042,8 @@
         <a href="#release-status">RELEASE STATUS</a>
         <a href="#game-content">CURRENT CONTENT</a>
         <a href="#android-incident">ANDROID STATUS</a>
+        <a href="#windows-requirements">WINDOWS PC</a>
+        <a href="#android-requirements">ANDROID SPECS</a>
         <a href="#game-systems">GAME SYSTEMS</a>
         <a href="#rpg-maker-mv">
           RPG MAKER MV
@@ -1127,6 +1129,11 @@
           </article>
         </div>
         <p class="release-status-footnote">Platform availability can change. Check the official incident notice and release notes before reinstalling or changing save files.</p>
+        <div class="help-official-links">
+          <a href="https://tenstudiosbc.itch.io/ssia-vanguard-chronicles/devlog/1777239/partially-solved-windows-version-is-up-and-running" target="_blank" rel="noopener noreferrer">Windows availability notice ↗</a>
+          <a href="https://tenstudiosbc.itch.io/ssia-vanguard-chronicles/devlog/1776467/incident-report-failure-to-create-new-game-and-load-game-new-sessions-and-load-existing-sessions" target="_blank" rel="noopener noreferrer">INC-2026-112 incident report ↗</a>
+          <a href="https://itch.io/t/7398012/-inc-2026-112-ssia-vc-112-new-game-load-game-failure" target="_blank" rel="noopener noreferrer">Incident discussion thread ↗</a>
+        </div>
       </section>
 
       <div class="helpcenter-topbar reveal">
@@ -1806,12 +1813,11 @@
 
             <p>
 
-              The Android edition uses the same RPG Maker MV
-              development foundation as the Windows release.
-              However, the 1.1.2 Android client is currently
-              under investigation because some devices can
-              freeze during game initialization or map loading.
-              There is no confirmed public fix at this time.
+              The Android edition shares the RPG Maker MV foundation
+              with Windows. The Android 1.1.2 client remains under
+              investigation for freezes during new-game initialization,
+              loading, and map rendering. No confirmed recovery fix
+              has been announced.
 
             </p>
 
@@ -1871,18 +1877,19 @@
 
 
         <!-- CURRENT GAME CONTENT -->
-        <article class="help-card reveal" id="game-content" data-keywords="1.1.2 phase 1 phase 2 bellemaire leivonia chapter act encrypted silence steel veins blind detective content story quest regions updates">
+        <article class="help-card reveal" id="game-content" data-keywords="1.1.2 phase 1 phase 2 bellemaire leivonia chapter act blind detective steel veins encrypted silence regions updates">
           <div class="help-card-inner">
             <span class="help-card-kicker">CONTENT DATABASE / 009</span>
             <h2>Current Game Content — Version 1.1.2</h2>
-            <p>Version 1.1.2 continues the story across Bellemaire and Leivonia. Content availability may depend on story progression and prerequisite quests.</p>
+            <p>Version 1.1.2 is the current major content line, with a phased rollout for the Bellemaire and Leivonia storylines. The official pre-download announcement lists the following content and unlock order:</p>
             <ul class="help-list">
-              <li><b>Bellemaire — Chapter 2, Act 1: Blind Detective.</b> Available as an episodic quest in the 1.1.2 content rollout.</li>
-              <li><b>Leivonia — Chapter 1, Act 2: Steel Veins.</b> Continue the Leivonia storyline after meeting its chapter prerequisites.</li>
-              <li><b>Leivonia — Chapter 1, Act 3: Encrypted Silence.</b> Follow the in-game quest unlock requirements; complete the preceding act first.</li>
-              <li>New and redesigned locations include Leivonia Downtown, the Mayor's Office, Little Hansa, the Little Hansa Nuclear Power Plant, the Apartment, and the Mittlemazigste Field Office underground car park.</li>
-              <li>Check the in-game quest log and official release notes for the latest unlock conditions and content availability.</li>
+              <li><b>Leivonia — Chapter 1, Act 2: Steel Veins.</b> Listed in the 1.1.2 Phase 2 rollout.</li>
+              <li><b>Leivonia — Chapter 1, Act 3: Encrypted Silence.</b> Follows Act 2 and is listed for the Phase 2 rollout.</li>
+              <li><b>Bellemaire — Chapter 2, Act 1: Blind Detective.</b> Episodic quest; the announcement specifies Leivonia Chapter 1, Act 2 as its prerequisite.</li>
+              <li>New locations listed for 1.1.2 include Leivonia Downtown, Leivonia Mayor's Office, Little Hansa, Little Hansa Nuclear Power Plant, the Apartment, and the Mittlemazigste Field Office underground car park.</li>
+              <li>Check the in-game quest log and official release announcement for current availability and unlock conditions.</li>
             </ul>
+            <p class="help-source-link"><a href="https://tenstudiosbc.itch.io/ssia-vanguard-chronicles/devlog/1767923/new-update-is-available-112-is-now-available-for-pre-download" target="_blank" rel="noopener noreferrer">Read the official Version 1.1.2 announcement ↗</a></p>
           </div>
         </article>
 
@@ -1903,6 +1910,39 @@
           </div>
         </article>
 
+        <!-- WINDOWS REQUIREMENTS -->
+        <article class="help-card reveal" id="windows-requirements" data-keywords="windows pc minimum requirements ram cpu processor graphics webgl nvidia geforce dotnet launcher tsbcplay storage">
+          <div class="help-card-inner">
+            <span class="help-card-kicker">PC SUPPORT / 013</span>
+            <h2>Windows Requirements and Launcher Compatibility</h2>
+            <p>The Windows build is distributed through TSBCPlay. The launcher requires Windows 10 or Windows 11 because it uses the .NET runtime.</p>
+            <ul class="help-list">
+              <li><b>Operating system:</b> Windows 10 / 11.</li>
+              <li><b>Memory:</b> 8 GB RAM.</li>
+              <li><b>Processor:</b> Intel Core i3-class or equivalent.</li>
+              <li><b>Graphics:</b> WebGL-compatible graphics; a dedicated NVIDIA GeForce GPU is recommended.</li>
+              <li><b>Storage:</b> 4 GB free space recommended.</li>
+              <li>Update TSBCPlay to 1.0.7Canary1 before installing or launching the current Windows build.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ANDROID REQUIREMENTS -->
+        <article class="help-card reveal" id="android-requirements" data-keywords="android minimum requirements galaxy a52s snapdragon 778g adreno 642l android 13 8gb ram storage">
+          <div class="help-card-inner">
+            <span class="help-card-kicker">MOBILE SUPPORT / 014</span>
+            <h2>Android Requirements</h2>
+            <p>The published Version 1.1.2 reference device is the Samsung Galaxy A52s 5G (8 GB RAM). This is a performance baseline, not a guarantee that every equivalent device will run the current Android client while the loading incident remains unresolved.</p>
+            <ul class="help-list">
+              <li><b>Memory:</b> 8 GB RAM.</li>
+              <li><b>Processor:</b> Qualcomm Snapdragon 778G-class or equivalent.</li>
+              <li><b>Graphics:</b> Adreno 642L-class GPU or equivalent.</li>
+              <li><b>Operating system:</b> Android 13 or later.</li>
+              <li><b>Storage:</b> 4 GB free space recommended.</li>
+            </ul>
+          </div>
+        </article>
+
         <!-- ANDROID INCIDENT STATUS -->
         <article class="help-card reveal" id="android-incident" data-keywords="android freeze freezing black screen startup loading map 1.1.2 incident 2026 112 crash investigation">
           <div class="help-card-inner">
@@ -1910,7 +1950,7 @@
             <h2>Android 1.1.2 — Known Loading Issue</h2>
             <p>TSBC Games has published an incident report covering freezes during new-game initialization, loading and map rendering. The issue has also been reported on some browser deployments; Android recovery remains under investigation.</p>
             <ul class="help-list">
-              <li>This incident affects 1.1.2 and corrective builds including 1.1.2.2 and 1.1.2.3, according to the published report.</li>
+              <li>The official incident report lists 1.1.2 and corrective builds 1.1.2.2 and 1.1.2.3 as affected. It records reports across Android, Windows TSBCPlay, and Web/Browser deployment; Windows was later reported operational after the launcher update.</li>
               <li>Removing one affected New Game sequence step did not fully resolve the freeze, so the root cause is not confirmed.</li>
               <li>Do not assume a fresh install, cache clearing, or repeated reinstall will fix the issue.</li>
               <li>When reporting, include your device model, Android version, exact app build, whether the screen is black or frozen, and the last screen you saw.</li>
