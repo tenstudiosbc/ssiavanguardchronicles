@@ -2280,3 +2280,18 @@ section p {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Footer directory: legal links and automatically generated page navigation. */
+.site-footer { padding: 2.5rem clamp(1rem, 5vw, 4rem); }
+.footer-directory { width: min(1180px, 100%); margin: 0 auto 2rem; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; text-align: left; }
+.footer-directory-column { min-width: 0; padding: 1rem; border: 1px solid var(--border); border-radius: 12px; background: rgba(15,27,35,.55); }
+.footer-directory-column h2 { margin: 0 0 .8rem; color: var(--accent); font: 600 .78rem var(--f-mono); letter-spacing: .1em; }
+.footer-directory .footer-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; justify-content: flex-start; }
+.footer-directory a, .footer-page-directory-list a { color: var(--text-dim); text-decoration: none; font-size: .95rem; }
+.footer-directory a:hover, .footer-page-directory-list a:hover { color: var(--accent); }
+.footer-page-directory-list { list-style: none; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem .75rem; margin: 0; padding: 0; }
+.footer-page-directory-list a[aria-current="page"] { color: var(--accent); }
+.footer-directory-loading { color: var(--text-muted); font-size: .9rem; }
+@media(max-width:760px) { .footer-directory { grid-template-columns: 1fr; gap: .8rem; } }
+@media(max-width:420px) { .footer-page-directory-list { grid-template-columns: 1fr; } }
