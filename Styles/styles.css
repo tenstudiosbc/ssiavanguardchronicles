@@ -2740,7 +2740,7 @@ section {
 }
 
 /* Content grids: use minmax(0, 1fr) to prevent long text forcing overflow. */
-:where(.specs-grid, .banners-grid, .news-grid, .characters-grid, .organisations-grid, .faction-grid) {
+:where(.specs-grid, .banners-grid, .news-grid, .characters-grid, .faction-grid) {
   display: grid;
   grid-template-columns: repeat( auto-fit, minmax(min(100%, 260px), 1fr) );
   gap: clamp(.8rem, 2vw, 1.25rem);
@@ -2754,7 +2754,7 @@ section {
   max-width: 100%;
   object-fit: cover;
 }
-:where(.characters-topbar, .organisations-topbar) {
+:where(.characters-topbar) {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -2896,7 +2896,7 @@ footer.site-footer .footer-directory .footer-page-directory-list > li > a {
   .hero-ctas { width: 100%; }
   .hero-ctas > * { flex: 1 1 140px; }
   .hero-data-bar { flex-wrap: wrap; }
-  :where(.help-grid, .organisations-grid) {
+  :where(.help-grid) {
     grid-template-columns: minmax(0, 1fr);
   }
   .tb-team-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
