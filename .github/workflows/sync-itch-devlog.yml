@@ -8,14 +8,28 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: sync-itch-devlog
+  cancel-in-progress: false
+
 jobs:
   update-devlog:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Check out website
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
       - name: Fetch itch.io RSS and update local cache
-        run: python3 Scripts/fetch-itch-devlog.py
+        run: python Scripts/fetch-itch-devlog.py
+
       - name: Commit cache when changed
         run: |
           if ! git diff --quiet -- News/devlog.json; then
