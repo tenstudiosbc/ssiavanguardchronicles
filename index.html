@@ -253,30 +253,64 @@
         <h2 class="section-title">Requirements</h2>
         <div class="section-line"></div>
       </div>
-      <div class="specs-grid reveal">
-        <div class="spec-box">
-          <div class="spec-label">Windows — Minimum Requirements</div>
-          <div class="spec-row"><span>Operating System</span><span>Windows 10 / 11</span></div>
-          <div class="spec-row"><span>Memory (RAM)</span><span>8 GB</span></div>
-          <div class="spec-row"><span>Processor</span><span>Intel Core i3-class or equivalent</span></div>
-          <div class="spec-row"><span>Graphics</span><span>WebGL-compatible GPU</span></div>
-          <div class="spec-row"><span>Storage</span><span>4 GB free space</span></div>
-        </div>
-        <div class="spec-box">
-          <div class="spec-label">Recommended Configuration</div>
-          <div class="spec-row"><span>Operating System</span><span>Windows 10 / 11 (64-bit)</span></div>
-          <div class="spec-row"><span>Memory (RAM)</span><span>8 GB or more</span></div>
-          <div class="spec-row"><span>Processor</span><span>Intel Core i3 or better</span></div>
-          <div class="spec-row"><span>Graphics</span><span>NVIDIA GeForce dedicated GPU preferred</span></div>
-          <div class="spec-row"><span>Storage</span><span>4 GB free space or more</span></div>
-        </div>
+      <div class="requirements-selector reveal">
+        <label for="requirements-platform">SELECT YOUR PLATFORM</label>
+        <select id="requirements-platform" aria-controls="requirements-windows requirements-android">
+          <option value="windows" selected>Windows PC</option>
+          <option value="android">Android</option>
+        </select>
       </div>
-      <p class="requirements-note">
-        <strong>Launcher compatibility:</strong> TSBCPlay Launcher requires Windows 10 or Windows 11 because it uses the .NET runtime. Windows 7 and Windows 8 are not supported.
-        A WebGL-compatible graphics device is required. Integrated graphics may work, while a dedicated NVIDIA GeForce GPU is recommended for smoother rendering.
-        The baseline configuration is informed by testing on an Intel Core i3-class system with 8 GB RAM and integrated Intel graphics; actual performance varies by device, drivers, and in-game settings.
-      </p>
-    </section>
+
+      <div class="requirements-platform-panel reveal" id="requirements-windows" data-platform-panel="windows">
+        <div class="requirements-platform-heading">
+          <span class="spec-label">WINDOWS PC / TSBCPLAY</span>
+          <span class="requirements-platform-status">Desktop edition</span>
+        </div>
+        <div class="specs-grid">
+          <div class="spec-box">
+            <div class="spec-label">Minimum Requirements</div>
+            <div class="spec-row"><span>Operating System</span><span>Windows 10 / 11</span></div>
+            <div class="spec-row"><span>Memory (RAM)</span><span>8 GB</span></div>
+            <div class="spec-row"><span>Processor</span><span>Intel Core i3-class or equivalent</span></div>
+            <div class="spec-row"><span>Graphics</span><span>WebGL-compatible GPU</span></div>
+            <div class="spec-row"><span>Storage</span><span>4 GB free space</span></div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-label">Recommended Configuration</div>
+            <div class="spec-row"><span>Operating System</span><span>Windows 10 / 11 (64-bit)</span></div>
+            <div class="spec-row"><span>Memory (RAM)</span><span>8 GB or more</span></div>
+            <div class="spec-row"><span>Processor</span><span>Intel Core i3 or better</span></div>
+            <div class="spec-row"><span>Graphics</span><span>Dedicated NVIDIA GeForce GPU preferred</span></div>
+            <div class="spec-row"><span>Storage</span><span>4 GB free space or more</span></div>
+          </div>
+        </div>
+        <p class="requirements-note">
+          <strong>TSBCPlay compatibility:</strong> The Windows launcher uses the .NET runtime and therefore requires Windows 10 or Windows 11. Windows 7 and Windows 8 are not supported. WebGL-compatible graphics are required; integrated graphics may work, while a dedicated NVIDIA GeForce GPU is recommended for smoother rendering.
+        </p>
+      </div>
+
+      <div class="requirements-platform-panel reveal" id="requirements-android" data-platform-panel="android" hidden>
+        <div class="requirements-platform-heading">
+          <span class="spec-label">ANDROID / MOBILE</span>
+          <span class="requirements-platform-status">Mobile edition</span>
+        </div>
+        <div class="specs-grid requirements-android-grid">
+          <div class="spec-box">
+            <div class="spec-label">Minimum Hardware Baseline</div>
+            <div class="spec-row"><span>Operating System</span><span>Android 13 or later</span></div>
+            <div class="spec-row"><span>Memory (RAM)</span><span>8 GB</span></div>
+            <div class="spec-row"><span>Processor</span><span>Snapdragon 778G-class</span></div>
+            <div class="spec-row"><span>Graphics</span><span>Adreno 642L-class GPU</span></div>
+            <div class="spec-row"><span>Storage</span><span>4 GB free space recommended</span></div>
+          </div>
+          <div class="spec-box requirements-device-card">
+            <div class="spec-label">Reference Device</div>
+            <h3>Samsung Galaxy A52s 5G</h3>
+            <p>The 8 GB RAM model is the reference hardware baseline used for Version 1.1.2 Android compatibility testing.</p>
+            <p class="requirements-device-caveat">Meeting these specifications does not guarantee a freeze-free experience while the Android loading issue is under investigation.</p>
+          </div>
+        </div>
+      </div>    </section>
   </div>
 
   <!-- FOOTER COMPONENT CONTAINER -->
