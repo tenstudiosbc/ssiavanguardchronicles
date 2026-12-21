@@ -65,3 +65,75 @@
   #requirements .spec-row span:last-child { text-align: left; }
   .requirements-note { padding: .85rem; font-size: .9rem; }
 }
+
+
+/* Platform requirements selector and panels */
+.requirements-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin: 0 auto 1.25rem;
+}
+.requirements-selector label {
+  color: var(--text-muted);
+  font: 700 .72rem var(--f-mono);
+  letter-spacing: .1em;
+}
+.requirements-selector select {
+  min-width: min(100%, 230px);
+  min-height: 46px;
+  padding: .7rem 2.5rem .7rem .9rem;
+  border: 1px solid var(--border-bright);
+  border-radius: 9px;
+  background: var(--surface2);
+  color: var(--text);
+  font: 600 .95rem var(--f-ui);
+}
+.requirements-selector select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.requirements-platform-panel[hidden] { display: none !important; }
+.requirements-platform-panel {
+  max-width: 100%;
+  min-width: 0;
+}
+.requirements-platform-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-bottom: .8rem;
+}
+.requirements-platform-status {
+  color: var(--accent);
+  font: 600 .72rem var(--f-mono);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+}
+.requirements-device-card h3 {
+  margin: .8rem 0;
+  color: var(--text);
+  font: 700 1.3rem var(--f-head);
+  overflow-wrap: anywhere;
+}
+.requirements-device-card p {
+  color: var(--text-dim);
+  line-height: 1.65;
+}
+.requirements-device-caveat {
+  margin-top: 1rem;
+  padding: .8rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface2);
+  border-radius: 0 8px 8px 0;
+  font-size: .88rem;
+}
+@media (max-width: 700px) {
+  #requirements .specs-grid { grid-template-columns: minmax(0, 1fr); }
+  .requirements-selector { align-items: stretch; flex-direction: column; }
+  .requirements-selector select { width: 100%; }
+}
