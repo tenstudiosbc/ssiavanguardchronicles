@@ -341,3 +341,133 @@
 @media (max-width: 380px) {
   .legal-toc-nav { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+/* Overflow protection for long legal copy, URLs and narrow viewports. */
+.legal-layout,
+.legal-content,
+.legal-content section,
+.legal-content p,
+.legal-content li,
+.legal-content h2,
+.legal-content h3,
+.legal-toc,
+.legal-toc nav,
+.legal-toc a,
+.legal-meta,
+.legal-callout {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.legal-content {
+  width: 100%;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.legal-content p,
+.legal-content li,
+.legal-content a,
+.legal-callout,
+.legal-meta,
+.legal-toc a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: auto;
+}
+.legal-content h2,
+.legal-content h3,
+.legal-hero h1,
+.legal-hero p {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.legal-content pre,
+.legal-content code,
+.legal-content kbd,
+.legal-content samp {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.legal-content img,
+.legal-content video,
+.legal-content iframe {
+  max-width: 100%;
+  height: auto;
+}
+.legal-content table {
+  max-width: 100%;
+}
+.privacy-table-wrap {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+.privacy-table {
+  width: 100%;
+  min-width: 520px;
+  table-layout: fixed;
+}
+.privacy-table th,
+.privacy-table td {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.legal-toc {
+  width: 100%;
+}
+.legal-toc-nav {
+  min-width: 0;
+}
+@media (max-width: 900px) {
+  .legal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .legal-content {
+    padding: clamp(.9rem, 3vw, 1.25rem);
+  }
+}
+@media (max-width: 600px) {
+  .legal-hero {
+    padding-inline: .75rem;
+  }
+  .legal-layout {
+    width: calc(100% - 1rem);
+    max-width: calc(100% - 1rem);
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .legal-content,
+  .legal-toc {
+    width: 100%;
+    padding: .9rem;
+  }
+  .legal-content p,
+  .legal-content li {
+    font-size: .94rem;
+    line-height: 1.68;
+  }
+  .legal-meta {
+    gap: .35rem .6rem;
+    font-size: .68rem;
+  }
+  .legal-toc-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 380px) {
+  .legal-content,
+  .legal-toc {
+    padding: .75rem;
+  }
+  .legal-toc-nav {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .privacy-table {
+    min-width: 500px;
+  }
+}
